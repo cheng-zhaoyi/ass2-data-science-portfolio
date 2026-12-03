@@ -9,5 +9,5 @@ The homepage content lives in [`index.md`](index.md).
 
 * 🌍 Global Land Temperature Analysis (1750–2015) — *completed*
 
-Visit the live site at: `[https://github.com/cheng-zhaoyi/data-science-project](https://github.com/cheng-zhaoyi/ass2-data-science-project)`
+Visit the live site at: `https://github.com/cheng-zhaoyi/ass2-data-science-project`
 
